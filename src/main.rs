@@ -40,9 +40,9 @@ async fn main() -> Result<()> {
     for (path, a_hash) in &paths_a {
         if let Some(b_hash) = paths_b.get(path) {
             if a_hash != b_hash {
-                println!("{} {path:#?} {}", "File".red(), "Checksum Mismatch!".red());
-                println!("{}{}", "File A checksum: ".red(), a_hash.to_string().red());
-                println!("{}{}", "File B checksum: ".red(), b_hash.to_string().red());
+                println!("{} {path:#?} {}", "File".bright_red(), "Checksum Mismatch!".bright_red());
+                println!("{}{}", "File A checksum: ".bright_red(), a_hash.to_string().bright_red());
+                println!("{}{}", "File B checksum: ".bright_red(), b_hash.to_string().bright_red());
                 checksum_fail = true;
             }
         }
